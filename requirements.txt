@@ -1,0 +1,4 @@
+pandas
+streamlit
+streamlit-calendar
+openpyxl
